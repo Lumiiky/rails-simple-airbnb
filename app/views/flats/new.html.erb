@@ -1,0 +1,27 @@
+<div class="container mt-3">
+  <div>
+    <div class="col-sm-8 offset-sm-2">
+      <h1>New flat</h1>
+      <div class="form-group m-5">
+        <%= form_with model: @flat do |f| %>
+        <%= f.label :name, class: "form-control" %>
+        <%= f.text_field :name, class: "form-control" %>
+        <br>
+        <%= f.label :address, class: "form-control" %>
+        <%= f.text_field :address, class: "form-control" %>
+        <br>
+        <%= f.label :description, class: "form-control" %>
+        <%= f.textarea :description, class: "form-control" %>
+        <br>
+        <%= f.label :price_per_night, class: "form-control" %>
+        <%= f.number_field :price_per_night, class: "form-control" %>
+        <br>
+        <%= f.label :number_of_guest, class: "form-control" %>
+        <%= f.number_field :number_of_guest, class: "form-control" %>
+        <br>
+        <%= f.submit class: "btn btn-primary" %>
+      <% end %>
+      </div>
+    </div>
+  </div>
+</div>
